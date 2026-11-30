@@ -1,6 +1,6 @@
 {
   "edition_id": "RE-FUNDING-2026-W49",
-  "generated_at": "2026-11-29T14:25:49.244Z",
+  "generated_at": "2026-11-30T17:12:13.575Z",
   "delivery_monday": "2026-11-30",
   "delivery_category": "DELIVERY_2026-11-30",
   "week_start": "2026-W49",
@@ -12,7 +12,7 @@
   "open_count": 10,
   "rolling_count": 35,
   "closed_count": 115,
-  "new_this_week_count": 1,
+  "new_this_week_count": 0,
   "selected_count": 10,
   "summary": "Osservatorio Bandi Edizione settimanale RE-FUNDING-2026-W49 con 10 opportunità prioritarie selezionate su 45 attive (166 censite).",
   "html_link": "https://Osservatorio-Urbano.github.io/osservatorio-bandi-re/newsletter/2026-W49.html",
@@ -201,7 +201,7 @@
     "open_bandi": 10,
     "rolling_verified": 35,
     "closed_bandi": 115,
-    "new_this_week": 1,
+    "new_this_week": 0,
     "selected_newsletter": 10,
     "unverified_excluded": 6
   }
