@@ -1,6 +1,18 @@
 {
   "editions": [
     {
+      "edition_id": "RE-FUNDING-2026-W50",
+      "iso_week": "2026-W50",
+      "delivery_monday": "2026-12-07",
+      "delivery_category": "DELIVERY_2026-12-07",
+      "generated_at": "2026-12-02T00:03:20.827Z",
+      "item_count": 10,
+      "active_pool": 44,
+      "total_pool": 169,
+      "status": "READY",
+      "url": "https://Osservatorio-Urbano.github.io/osservatorio-bandi-re/newsletter/2026-W50.html"
+    },
+    {
       "edition_id": "RE-FUNDING-2026-W49",
       "iso_week": "2026-W49",
       "delivery_monday": "2026-11-30",

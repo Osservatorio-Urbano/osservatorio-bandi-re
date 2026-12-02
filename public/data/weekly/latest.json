@@ -1,109 +1,22 @@
 {
-  "edition_id": "RE-FUNDING-2026-W49",
-  "generated_at": "2026-11-30T17:16:28.446Z",
-  "delivery_monday": "2026-11-30",
-  "delivery_category": "DELIVERY_2026-11-30",
-  "week_start": "2026-W49",
-  "week_end": "2026-W49",
+  "edition_id": "RE-FUNDING-2026-W50",
+  "generated_at": "2026-12-02T00:03:20.827Z",
+  "delivery_monday": "2026-12-07",
+  "delivery_category": "DELIVERY_2026-12-07",
+  "week_start": "2026-W50",
+  "week_end": "2026-W50",
   "status": "READY",
   "quality_passed": true,
-  "item_count": 166,
-  "active_count": 45,
-  "open_count": 10,
-  "rolling_count": 35,
-  "closed_count": 115,
-  "new_this_week_count": 0,
+  "item_count": 169,
+  "active_count": 44,
+  "open_count": 6,
+  "rolling_count": 38,
+  "closed_count": 119,
+  "new_this_week_count": 3,
   "selected_count": 10,
-  "summary": "Osservatorio Bandi Edizione settimanale RE-FUNDING-2026-W49 con 10 opportunità prioritarie selezionate su 45 attive (166 censite).",
-  "html_link": "https://Osservatorio-Urbano.github.io/osservatorio-bandi-re/newsletter/2026-W49.html",
+  "summary": "Osservatorio Bandi Edizione settimanale RE-FUNDING-2026-W50 con 10 opportunità prioritarie selezionate su 44 attive (169 censite).",
+  "html_link": "https://Osservatorio-Urbano.github.io/osservatorio-bandi-re/newsletter/2026-W50.html",
   "selected_opportunities": [
-    {
-      "id": "re-bando-279e702ea2",
-      "titolo": "Bando Crowdfunding: una spinta per il Sociale",
-      "ente": "Fondazione Cassa di Risparmio di Fano",
-      "scadenza": "sportello",
-      "scadenza_label": "A sportello aperto",
-      "beneficiari": "Enti locali, Terzo Settore, Partenariati pubblico-privati, Istituti scolastici ed Enti non profit",
-      "intensita_aiuto": "€ 15.000",
-      "fonte_url": "https://www.fondazionecarifano.it/progetti/bando-crowdfunding/",
-      "ragione_strategica": "Ammissibilità confermata per il Comune o ATS capofila (+25)",
-      "stato_verifica": "Fondazione Cassa di Risparmio di Fano",
-      "score": 100,
-      "linee": [
-        "L1",
-        "L5"
-      ]
-    },
-    {
-      "id": "re-bando-f57fd310d1",
-      "titolo": "HORIZON-NEB-2026-01 (destinazione BUSINESS) - Marginalita abitativa, investimenti e riuso di spazi vacanti o sottoutilizzati",
-      "ente": "Commissione europea",
-      "scadenza": "2026-12-01",
-      "scadenza_label": "01/12/2026",
-      "beneficiari": "Consorzio di almeno 3 soggetti giuridici indipendenti stabiliti in 3 diversi Stati membri/Paesi associati (condizioni generali Horizon Europe richiamate nella scheda topic): un comune e ammissibile come coordinatore o come partner.",
-      "intensita_aiuto": "BUSINESS-01 10.500.000 EUR (3 progetti); BUSINESS-02 7.000.000 EUR (2 progetti); BUSINESS-03 9.000.000 EUR (2 progetti)",
-      "fonte_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2026-01-BUSINESS-01",
-      "ragione_strategica": "Ammissibilità confermata per il Comune o ATS capofila (+25)",
-      "stato_verifica": "Commissione europea",
-      "score": 100,
-      "linee": [
-        "L1",
-        "L5",
-        "L2"
-      ]
-    },
-    {
-      "id": "re-bando-22f6ed865c",
-      "titolo": "HORIZON-NEB-2026-01 (destinazione PARTICIPATION) - Quartieri belli, inclusivi e sostenibili: senza dimora, design degli spazi e benessere degli abitanti",
-      "ente": "Commissione europea",
-      "scadenza": "2026-12-01",
-      "scadenza_label": "01/12/2026",
-      "beneficiari": "Consorzio di almeno 3 soggetti giuridici indipendenti stabiliti in 3 diversi Stati membri/Paesi associati (condizioni generali Horizon Europe richiamate nella scheda topic): un comune e ammissibile come coordinatore o come partner.",
-      "intensita_aiuto": "PARTICIPATION-01 12.600.000 EUR (2 progetti); PARTICIPATION-02 10.000.000 EUR (2 progetti); PARTICIPATION-03 15.000.000 EUR (3 progetti)",
-      "fonte_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2026-01-PARTICIPATION-01",
-      "ragione_strategica": "Ammissibilità confermata per il Comune o ATS capofila (+25)",
-      "stato_verifica": "Commissione europea",
-      "score": 100,
-      "linee": [
-        "L1",
-        "L5",
-        "L3"
-      ]
-    },
-    {
-      "id": "re-bando-3fd27fee60",
-      "titolo": "HORIZON-NEB-2026-01 (destinazione REGEN) - Rigenerazione dell'ambiente costruito: comfort termico, manutenzione degli edifici e uso dello spazio verticale",
-      "ente": "Commissione europea",
-      "scadenza": "2026-12-01",
-      "scadenza_label": "01/12/2026",
-      "beneficiari": "Consorzio di almeno 3 soggetti giuridici indipendenti stabiliti in 3 diversi Stati membri/Paesi associati (condizioni generali Horizon Europe richiamate nella scheda topic): un comune e ammissibile come coordinatore o come partner.",
-      "intensita_aiuto": "REGEN-01 12.000.000 EUR (3 progetti); REGEN-02 10.000.000 EUR (2 progetti); REGEN-03 15.000.000 EUR (3 progetti)",
-      "fonte_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2026-01-REGEN-01",
-      "ragione_strategica": "Ammissibilità confermata per il Comune o ATS capofila (+25)",
-      "stato_verifica": "Commissione europea",
-      "score": 100,
-      "linee": [
-        "L3",
-        "L5"
-      ]
-    },
-    {
-      "id": "re-bando-0daf149e54",
-      "titolo": "Avviso pubblico per la selezione di eventi sportivi di rilevanza nazionale e internazionale 2026",
-      "ente": "Dipartimento per lo Sport - PCM",
-      "scadenza": "2026-12-01",
-      "scadenza_label": "01/12/2026",
-      "beneficiari": "ASD/SSD, comitati organizzatori, federazioni sportive, EPS, enti e società pubbliche o private con titolo di esclusività nell'organizzazione dell'evento (quindi anche Comuni titolari dell'evento)",
-      "intensita_aiuto": "7.500.000 euro",
-      "fonte_url": "https://www.sport.governo.it/it/bandi-e-avvisi/realizzazione-di-eventi-sportivi-di-rilevanza-nazionale-ed-internazionale/avviso-2026/pubblicato-il-nuovo-avviso-per-la-selezione-di-eventi-sportivi-di-rilevanza-nazionale-e-internazionale-2026/",
-      "ragione_strategica": "Ammissibilità confermata per il Comune o ATS capofila (+25)",
-      "stato_verifica": "Dipartimento per lo Sport - PCM",
-      "score": 100,
-      "linee": [
-        "L1",
-        "L2"
-      ]
-    },
     {
       "id": "re-bando-9dd80a97c2",
       "titolo": "Accordi di investimento e servizi per l'attrattività",
@@ -137,6 +50,23 @@
         "L1",
         "L5",
         "L6"
+      ]
+    },
+    {
+      "id": "re-bando-279e702ea2",
+      "titolo": "Bando Crowdfunding: una spinta per il Sociale",
+      "ente": "Fondazione Cassa di Risparmio di Fano",
+      "scadenza": "sportello",
+      "scadenza_label": "A sportello aperto",
+      "beneficiari": "Enti locali, Terzo Settore, Partenariati pubblico-privati, Istituti scolastici ed Enti non profit",
+      "intensita_aiuto": "€ 15.000",
+      "fonte_url": "https://www.fondazionecarifano.it/progetti/bando-crowdfunding/",
+      "ragione_strategica": "Ammissibilità confermata per il Comune o ATS capofila (+25)",
+      "stato_verifica": "Fondazione Cassa di Risparmio di Fano",
+      "score": 100,
+      "linee": [
+        "L1",
+        "L5"
       ]
     },
     {
@@ -192,16 +122,84 @@
         "L4",
         "L5"
       ]
+    },
+    {
+      "id": "re-bando-e1cd9c0d1b",
+      "titolo": "Bando Welfare 2026_11/16 — progetti per preadolescenti e adolescenti (11-14 anni)",
+      "ente": "Fondazione Pietro Manodori (Reggio Emilia)",
+      "scadenza": "sportello",
+      "scadenza_label": "A sportello aperto",
+      "beneficiari": "Alleanze tra enti del terzo settore, istituzioni, realtà ecclesiastiche e famiglie operanti sul territorio reggiano. Il Comune di Reggio Emilia è ammissibile come partner istituzionale delle alleanze territoriali (già partner in progetti Manodori, es. «Sottosopra»).",
+      "intensita_aiuto": "n.d.",
+      "fonte_url": "https://www.fondazionemanodori.it/contributi/bando-welfare-2026/",
+      "ragione_strategica": "Ammissibilità confermata per il Comune o ATS capofila (+25)",
+      "stato_verifica": "Fondazione Pietro Manodori (Reggio Emilia)",
+      "score": 100,
+      "linee": [
+        "L1",
+        "L5"
+      ]
+    },
+    {
+      "id": "re-bando-334a9da4a6",
+      "titolo": "Bando WELFARE CONNESSO",
+      "ente": "Fondazione Cariparma",
+      "scadenza": "sportello",
+      "scadenza_label": "A sportello aperto",
+      "beneficiari": "Enti locali, Terzo Settore, Scuole ed Enti no-profit",
+      "intensita_aiuto": "n.d.",
+      "fonte_url": "https://www.fondazionecrp.it/contributi/richiedere-un-contributo/bandi-2026/welfare-connesso/",
+      "ragione_strategica": "Ammissibilità confermata per il Comune o ATS capofila (+25)",
+      "stato_verifica": "Fondazione Cariparma",
+      "score": 100,
+      "linee": [
+        "L1",
+        "L5"
+      ]
+    },
+    {
+      "id": "re-bando-e834f38476",
+      "titolo": "Call for startup!",
+      "ente": "Fondazione del Monte Faenza",
+      "scadenza": "sportello",
+      "scadenza_label": "A sportello aperto",
+      "beneficiari": "Enti locali, Terzo Settore, Partenariati pubblico-privati, Istituti scolastici ed Enti non profit",
+      "intensita_aiuto": "Da regolamento di erogazione",
+      "fonte_url": "https://fondazionemontefaenza.it/bandoclab2025/",
+      "ragione_strategica": "Ammissibilità confermata per il Comune o ATS capofila (+25)",
+      "stato_verifica": "Fondazione del Monte Faenza",
+      "score": 100,
+      "linee": [
+        "L2",
+        "L5"
+      ]
+    },
+    {
+      "id": "re-bando-b48c017517",
+      "titolo": "Cammini e vie di pellegrinaggio",
+      "ente": "Regione Emilia-Romagna - Turismo",
+      "scadenza": "sportello",
+      "scadenza_label": "A sportello aperto",
+      "beneficiari": "Enti del Terzo settore ed enti pubblici",
+      "intensita_aiuto": "n.d.",
+      "fonte_url": "https://imprese.regione.emilia-romagna.it/leggi-atti-bandi/tutti-i-bandi/turismo/cammini-e-vie-di-pellegrinaggio",
+      "ragione_strategica": "Ammissibilità confermata per il Comune o ATS capofila (+25)",
+      "stato_verifica": "Regione Emilia-Romagna - Turismo",
+      "score": 100,
+      "linee": [
+        "L2",
+        "L6"
+      ]
     }
   ],
   "quality_report": {
-    "total_records": 166,
-    "valid_records": 166,
-    "active_opportunities": 45,
-    "open_bandi": 10,
-    "rolling_verified": 35,
-    "closed_bandi": 115,
-    "new_this_week": 0,
+    "total_records": 169,
+    "valid_records": 169,
+    "active_opportunities": 44,
+    "open_bandi": 6,
+    "rolling_verified": 38,
+    "closed_bandi": 119,
+    "new_this_week": 3,
     "selected_newsletter": 10,
     "unverified_excluded": 6
   }

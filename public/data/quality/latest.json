@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-11-30T17:12:13.709Z",
+  "timestamp": "2026-12-02T00:03:21.111Z",
   "dataset_version": "2.0.0-canonical",
-  "total_records": 166,
+  "total_records": 169,
   "schema_valid": true,
   "duplicates_found": 0,
   "invalid_urls": 0,
-  "freshness_hours": 24,
+  "freshness_hours": 0,
   "status": "PASSED",
   "checks": [
     {
@@ -16,7 +16,7 @@
     {
       "name": "Volume & Completeness Check",
       "passed": true,
-      "details": "Trovati 166 record (soglia minima >= 100 rispettata)."
+      "details": "Trovati 169 record (soglia minima >= 100 rispettata)."
     },
     {
       "name": "ID Uniqueness & Deduplication",
@@ -26,17 +26,17 @@
     {
       "name": "Canonical URL Integrity",
       "passed": true,
-      "details": "Tutti i 166 URL sono formalmente validi con protocollo HTTP/HTTPS."
+      "details": "Tutti i 169 URL sono formalmente validi con protocollo HTTP/HTTPS."
     },
     {
       "name": "Dataset Freshness Policy",
       "passed": true,
-      "details": "Data metadati: 2026-11-30. Coerente con la finestra temporale di osservatorio."
+      "details": "Data metadati: 2026-12-02. Coerente con la finestra temporale di osservatorio."
     },
     {
       "name": "State & Score Consistency",
       "passed": false,
-      "details": "Trovati 17 bandi chiusi con score anomalo (>80)."
+      "details": "Trovati 21 bandi chiusi con score anomalo (>80)."
     }
   ]
 }
