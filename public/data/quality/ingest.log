@@ -1,27 +1,20 @@
-[2026-12-02T00:03:08.399Z] Dataset consolidato caricato: 166 record attuali.
-[2026-12-02T00:03:08.399Z] Inizio interrogazione connettori ufficiali...
-[2026-12-02T00:03:08.400Z] Interrogazione: PR FESR ed Energia Emilia-Romagna...
-[2026-12-02T00:03:10.580Z] -> PR FESR ed Energia Emilia-Romagna: 14 bandi ricevuti in 2180ms, 0 errori.
-[2026-12-02T00:03:10.580Z] Interrogazione: PA Digitale 2026 (PNRR)...
-[2026-12-02T00:03:11.305Z] -> PA Digitale 2026 (PNRR): 5 bandi ricevuti in 725ms, 0 errori.
-[2026-12-02T00:03:11.305Z] Interrogazione: European Commission SEDIA API...
-[2026-12-02T00:03:12.083Z] -> European Commission SEDIA API: 10 bandi ricevuti in 778ms, 0 errori.
-[2026-12-02T00:03:12.084Z] [PROROGA/MODIFICA] European Urban Mobility Observatory and Support including Web Portal Management, SUMP-Related Activities and Urban Mobility Scoreboard (SUMI — Sustainable Urban Mobility Indicators): nuova scadenza 2021-09-01
-[2026-12-02T00:03:12.084Z] [PROROGA/MODIFICA] European Urban Mobility Observatory and Support including Web Portal Management, SUMP-Related Activities and Urban Mobility Scoreboard (SUMI — Sustainable Urban Mobility Indicators): nuova scadenza 2013-06-04
-[2026-12-02T00:03:12.084Z] [PROROGA/MODIFICA] European Urban Mobility Observatory and Support including Web Portal Management, SUMP-Related Activities and Urban Mobility Scoreboard (SUMI — Sustainable Urban Mobility Indicators): nuova scadenza 2014-06-27
-[2026-12-02T00:03:12.084Z] Interrogazione: Fondazioni Manodori e Cariparma...
-[2026-12-02T00:03:18.240Z] -> Fondazioni Manodori e Cariparma: 3 bandi ricevuti in 6156ms, 1 errori.
-[2026-12-02T00:03:18.242Z] [NUOVA OPPORTUNITA] Bando GENERARE CONOSCENZA PER CRESCERE INSIEME (Fondazione Cariparma) - Score: 95
-[2026-12-02T00:03:18.243Z] [NUOVA OPPORTUNITA] Bando WELFARE CONNESSO (Fondazione Cariparma) - Score: 100
-[2026-12-02T00:03:18.243Z] [NUOVA OPPORTUNITA] Bando AVERE CURA DI CHI CURA (Fondazione Cariparma) - Score: 95
-[2026-12-02T00:03:18.243Z] Interrogazione: Open Fundraising (Bandi Fondazioni Erogative Italiane)...
-[2026-12-02T00:03:19.792Z] -> Open Fundraising (Bandi Fondazioni Erogative Italiane): 15 bandi ricevuti in 1549ms, 0 errori.
-[2026-12-02T00:03:19.792Z] Interrogazione: Fondazione Unipolis (Welfare, Mobilità & Disuguaglianze)...
-[2026-12-02T00:03:20.756Z] -> Fondazione Unipolis (Welfare, Mobilità & Disuguaglianze): 0 bandi ricevuti in 964ms, 0 errori.
-[2026-12-02T00:03:20.756Z] [SCADENZA AUTOMATICA] Archiviato bando HORIZON-NEB-2026-01 (destinazione BUSINESS) - Marginalita abitativa, investimenti e riuso di spazi vacanti o sottoutilizzati (scaduto il 2026-12-01)
-[2026-12-02T00:03:20.756Z] [SCADENZA AUTOMATICA] Archiviato bando HORIZON-NEB-2026-01 (destinazione PARTICIPATION) - Quartieri belli, inclusivi e sostenibili: senza dimora, design degli spazi e benessere degli abitanti (scaduto il 2026-12-01)
-[2026-12-02T00:03:20.756Z] [SCADENZA AUTOMATICA] Archiviato bando HORIZON-NEB-2026-01 (destinazione REGEN) - Rigenerazione dell'ambiente costruito: comfort termico, manutenzione degli edifici e uso dello spazio verticale (scaduto il 2026-12-01)
-[2026-12-02T00:03:20.756Z] [SCADENZA AUTOMATICA] Archiviato bando Avviso pubblico per la selezione di eventi sportivi di rilevanza nazionale e internazionale 2026 (scaduto il 2026-12-01)
-[2026-12-02T00:03:20.756Z] Riepilogo scansione: 3 nuove opportunità, 3 aggiornate/prorogate, 4 archiviate.
-[2026-12-02T00:03:20.760Z] Dataset canonico salvato con 169 record in: /home/runner/work/osservatorio-bandi-re/osservatorio-bandi-re/public/data/bandi.json
-[2026-12-02T00:03:20.760Z] Report stato fonti salvato in: /home/runner/work/osservatorio-bandi-re/osservatorio-bandi-re/public/data/quality/sources-status.json
+[2026-12-03T05:21:18.018Z] Dataset consolidato caricato: 169 record attuali.
+[2026-12-03T05:21:18.018Z] Inizio interrogazione connettori ufficiali...
+[2026-12-03T05:21:18.018Z] Interrogazione: PR FESR ed Energia Emilia-Romagna...
+[2026-12-03T05:21:20.158Z] -> PR FESR ed Energia Emilia-Romagna: 14 bandi ricevuti in 2140ms, 0 errori.
+[2026-12-03T05:21:20.158Z] Interrogazione: PA Digitale 2026 (PNRR)...
+[2026-12-03T05:21:21.172Z] -> PA Digitale 2026 (PNRR): 5 bandi ricevuti in 1014ms, 0 errori.
+[2026-12-03T05:21:21.172Z] Interrogazione: European Commission SEDIA API...
+[2026-12-03T05:21:22.204Z] -> European Commission SEDIA API: 10 bandi ricevuti in 1032ms, 0 errori.
+[2026-12-03T05:21:22.204Z] [PROROGA/MODIFICA] European Urban Mobility Observatory and Support including Web Portal Management, SUMP-Related Activities and Urban Mobility Scoreboard (SUMI — Sustainable Urban Mobility Indicators): nuova scadenza 2021-09-01
+[2026-12-03T05:21:22.204Z] [PROROGA/MODIFICA] European Urban Mobility Observatory and Support including Web Portal Management, SUMP-Related Activities and Urban Mobility Scoreboard (SUMI — Sustainable Urban Mobility Indicators): nuova scadenza 2013-06-04
+[2026-12-03T05:21:22.204Z] [PROROGA/MODIFICA] European Urban Mobility Observatory and Support including Web Portal Management, SUMP-Related Activities and Urban Mobility Scoreboard (SUMI — Sustainable Urban Mobility Indicators): nuova scadenza 2014-06-27
+[2026-12-03T05:21:22.204Z] Interrogazione: Fondazioni Manodori e Cariparma...
+[2026-12-03T05:21:29.770Z] -> Fondazioni Manodori e Cariparma: 3 bandi ricevuti in 7566ms, 1 errori.
+[2026-12-03T05:21:29.770Z] Interrogazione: Open Fundraising (Bandi Fondazioni Erogative Italiane)...
+[2026-12-03T05:21:31.680Z] -> Open Fundraising (Bandi Fondazioni Erogative Italiane): 15 bandi ricevuti in 1910ms, 0 errori.
+[2026-12-03T05:21:31.680Z] Interrogazione: Fondazione Unipolis (Welfare, Mobilità & Disuguaglianze)...
+[2026-12-03T05:21:32.945Z] -> Fondazione Unipolis (Welfare, Mobilità & Disuguaglianze): 0 bandi ricevuti in 1265ms, 0 errori.
+[2026-12-03T05:21:32.945Z] Riepilogo scansione: 0 nuove opportunità, 3 aggiornate/prorogate, 0 archiviate.
+[2026-12-03T05:21:32.949Z] Dataset canonico salvato con 169 record in: /home/runner/work/osservatorio-bandi-re/osservatorio-bandi-re/public/data/bandi.json
+[2026-12-03T05:21:32.949Z] Report stato fonti salvato in: /home/runner/work/osservatorio-bandi-re/osservatorio-bandi-re/public/data/quality/sources-status.json

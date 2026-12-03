@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02T00:03:21.111Z",
+  "timestamp": "2026-12-03T05:21:33.231Z",
   "dataset_version": "2.0.0-canonical",
   "total_records": 169,
   "schema_valid": true,
@@ -31,7 +31,7 @@
     {
       "name": "Dataset Freshness Policy",
       "passed": true,
-      "details": "Data metadati: 2026-12-02. Coerente con la finestra temporale di osservatorio."
+      "details": "Data metadati: 2026-12-03. Coerente con la finestra temporale di osservatorio."
     },
     {
       "name": "State & Score Consistency",
