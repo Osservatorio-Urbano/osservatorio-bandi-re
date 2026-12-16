@@ -26,7 +26,7 @@
         "Fondazioni": 36
       }
     },
-    "ultima_acquisizione_automatica": "2026-12-16T01:25:00.782Z"
+    "ultima_acquisizione_automatica": "2026-12-16T16:09:58.578Z"
   },
   "bandi": [
     {
@@ -10496,6 +10496,18 @@
         },
         {
           "date": "2026-12-14",
+          "note": "Proroga/modifica scadenza da fonte ufficiale: da 2013-06-04 a 2014-06-27."
+        },
+        {
+          "date": "2026-12-16",
+          "note": "Proroga/modifica scadenza da fonte ufficiale: da 2014-06-27 a 2021-09-01."
+        },
+        {
+          "date": "2026-12-16",
+          "note": "Proroga/modifica scadenza da fonte ufficiale: da 2021-09-01 a 2013-06-04."
+        },
+        {
+          "date": "2026-12-16",
           "note": "Proroga/modifica scadenza da fonte ufficiale: da 2013-06-04 a 2014-06-27."
         },
         {
