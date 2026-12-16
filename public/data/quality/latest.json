@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-14T23:01:24.320Z",
+  "timestamp": "2026-12-16T01:25:00.922Z",
   "dataset_version": "2.0.0-canonical",
   "total_records": 169,
   "schema_valid": true,
   "duplicates_found": 0,
   "invalid_urls": 0,
-  "freshness_hours": 24,
+  "freshness_hours": 0,
   "status": "PASSED",
   "checks": [
     {
@@ -31,12 +31,12 @@
     {
       "name": "Dataset Freshness Policy",
       "passed": true,
-      "details": "Data metadati: 2026-12-14. Coerente con la finestra temporale di osservatorio."
+      "details": "Data metadati: 2026-12-16. Coerente con la finestra temporale di osservatorio."
     },
     {
       "name": "State & Score Consistency",
       "passed": false,
-      "details": "Trovati 21 bandi chiusi con score anomalo (>80)."
+      "details": "Trovati 23 bandi chiusi con score anomalo (>80)."
     }
   ]
 }

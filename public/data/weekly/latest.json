@@ -1,6 +1,6 @@
 {
   "edition_id": "RE-FUNDING-2026-W52",
-  "generated_at": "2026-12-14T23:06:57.433Z",
+  "generated_at": "2026-12-16T01:25:00.837Z",
   "delivery_monday": "2026-12-21",
   "delivery_category": "DELIVERY_2026-12-21",
   "week_start": "2026-W52",
@@ -8,32 +8,15 @@
   "status": "READY",
   "quality_passed": true,
   "item_count": 169,
-  "active_count": 44,
-  "open_count": 6,
+  "active_count": 42,
+  "open_count": 4,
   "rolling_count": 38,
-  "closed_count": 119,
+  "closed_count": 121,
   "new_this_week_count": 0,
   "selected_count": 10,
-  "summary": "Osservatorio Bandi Edizione settimanale RE-FUNDING-2026-W52 con 10 opportunità prioritarie selezionate su 44 attive (169 censite).",
+  "summary": "Osservatorio Bandi Edizione settimanale RE-FUNDING-2026-W52 con 10 opportunità prioritarie selezionate su 42 attive (169 censite).",
   "html_link": "https://Osservatorio-Urbano.github.io/osservatorio-bandi-re/newsletter/2026-W52.html",
   "selected_opportunities": [
-    {
-      "id": "re-bando-9dd80a97c2",
-      "titolo": "Accordi di investimento e servizi per l'attrattività",
-      "ente": "Regione Emilia-Romagna - Imprese e attività produttive",
-      "scadenza": "2026-12-15",
-      "scadenza_label": "15/12/2026",
-      "beneficiari": "Enti pubblici, Università",
-      "intensita_aiuto": "n.d.",
-      "fonte_url": "https://imprese.regione.emilia-romagna.it/leggi-atti-bandi/tutti-i-bandi/internazionalizzazione/accordi-di-investimento-e-servizi",
-      "ragione_strategica": "Ammissibilità confermata per il Comune o ATS capofila (+25)",
-      "stato_verifica": "Regione Emilia-Romagna - Imprese e attività produttive",
-      "score": 100,
-      "linee": [
-        "L2",
-        "L6"
-      ]
-    },
     {
       "id": "re-bando-935620b464",
       "titolo": "Assegni di cura",
@@ -158,6 +141,23 @@
       ]
     },
     {
+      "id": "re-bando-fe838cd312",
+      "titolo": "Call for Resource Attraction – Co-financing Measure",
+      "ente": "Fondazione Cassa di Risparmio di Cuneo",
+      "scadenza": "2026-12-31",
+      "scadenza_label": "31/12/2026",
+      "beneficiari": "Enti locali, Terzo Settore, Partenariati pubblico-privati, Istituti scolastici ed Enti non profit",
+      "intensita_aiuto": "€ 50.000",
+      "fonte_url": "https://fondazionecrc.it/en/cosafacciamo/bando-attrazione-risorse-misura-cofinanziamento/",
+      "ragione_strategica": "Ammissibilità confermata per il Comune o ATS capofila (+25)",
+      "stato_verifica": "Fondazione Cassa di Risparmio di Cuneo",
+      "score": 100,
+      "linee": [
+        "L2",
+        "L5"
+      ]
+    },
+    {
       "id": "re-bando-e834f38476",
       "titolo": "Call for startup!",
       "ente": "Fondazione del Monte Faenza",
@@ -195,10 +195,10 @@
   "quality_report": {
     "total_records": 169,
     "valid_records": 169,
-    "active_opportunities": 44,
-    "open_bandi": 6,
+    "active_opportunities": 42,
+    "open_bandi": 4,
     "rolling_verified": 38,
-    "closed_bandi": 119,
+    "closed_bandi": 121,
     "new_this_week": 0,
     "selected_newsletter": 10,
     "unverified_excluded": 6
