@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-18T11:29:34.105Z",
+  "timestamp": "2026-12-19T10:55:07.705Z",
   "total_sources_monitored": 9,
   "active_operative_sources": 6,
   "planned_sources": 3,
-  "last_scan_date": "2026-12-18",
+  "last_scan_date": "2026-12-19",
   "new_opportunities_found": 0,
   "updated_opportunities": 3,
   "expired_opportunities": 0,
@@ -13,11 +13,11 @@
       "name": "PR FESR ed Energia Emilia-Romagna",
       "method": "rss_2_0",
       "status": "operativa",
-      "last_scanned_at": "2026-12-18T11:29:15.606Z",
+      "last_scanned_at": "2026-12-19T10:54:15.774Z",
       "items_acquired": 14,
       "errors_count": 0,
       "errors": [],
-      "response_time_ms": 5175,
+      "response_time_ms": 2137,
       "endpoint_reachable": true
     },
     {
@@ -25,11 +25,11 @@
       "name": "PA Digitale 2026 (PNRR)",
       "method": "open_data_portal",
       "status": "operativa",
-      "last_scanned_at": "2026-12-18T11:29:16.535Z",
+      "last_scanned_at": "2026-12-19T10:54:16.959Z",
       "items_acquired": 5,
       "errors_count": 0,
       "errors": [],
-      "response_time_ms": 929,
+      "response_time_ms": 1185,
       "endpoint_reachable": true
     },
     {
@@ -37,11 +37,11 @@
       "name": "European Commission SEDIA API",
       "method": "api_rest",
       "status": "operativa",
-      "last_scanned_at": "2026-12-18T11:29:19.497Z",
+      "last_scanned_at": "2026-12-19T10:54:17.973Z",
       "items_acquired": 10,
       "errors_count": 0,
       "errors": [],
-      "response_time_ms": 2962,
+      "response_time_ms": 1013,
       "endpoint_reachable": true
     },
     {
@@ -49,13 +49,13 @@
       "name": "Fondazioni Manodori e Cariparma",
       "method": "html_scrape",
       "status": "operativa",
-      "last_scanned_at": "2026-12-18T11:29:31.927Z",
+      "last_scanned_at": "2026-12-19T10:54:24.498Z",
       "items_acquired": 3,
       "errors_count": 1,
       "errors": [
         "HTTP 403 Forbidden"
       ],
-      "response_time_ms": 12430,
+      "response_time_ms": 6524,
       "endpoint_reachable": false
     },
     {
@@ -63,23 +63,28 @@
       "name": "Open Fundraising (Bandi Fondazioni Erogative Italiane)",
       "method": "open_data_portal",
       "status": "operativa",
-      "last_scanned_at": "2026-12-18T11:29:33.146Z",
-      "items_acquired": 15,
-      "errors_count": 0,
-      "errors": [],
-      "response_time_ms": 1219,
-      "endpoint_reachable": true
+      "last_scanned_at": "2026-12-19T10:55:06.465Z",
+      "items_acquired": 0,
+      "errors_count": 4,
+      "errors": [
+        "fetch failed",
+        "fetch failed",
+        "fetch failed",
+        "fetch failed"
+      ],
+      "response_time_ms": 41967,
+      "endpoint_reachable": false
     },
     {
       "id": "fondazione_unipolis",
       "name": "Fondazione Unipolis (Welfare, Mobilità & Disuguaglianze)",
       "method": "html_scrape",
       "status": "operativa",
-      "last_scanned_at": "2026-12-18T11:29:34.100Z",
+      "last_scanned_at": "2026-12-19T10:55:07.699Z",
       "items_acquired": 0,
       "errors_count": 0,
       "errors": [],
-      "response_time_ms": 954,
+      "response_time_ms": 1234,
       "endpoint_reachable": true
     },
     {
