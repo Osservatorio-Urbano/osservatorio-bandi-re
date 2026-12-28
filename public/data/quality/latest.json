@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-27T11:56:28.806Z",
+  "timestamp": "2026-12-28T14:39:02.219Z",
   "dataset_version": "2.0.0-canonical",
   "total_records": 169,
   "schema_valid": true,
   "duplicates_found": 0,
   "invalid_urls": 0,
-  "freshness_hours": 0,
+  "freshness_hours": 24,
   "status": "PASSED",
   "checks": [
     {
@@ -31,7 +31,7 @@
     {
       "name": "Dataset Freshness Policy",
       "passed": true,
-      "details": "Data metadati: 2026-12-27. Coerente con la finestra temporale di osservatorio."
+      "details": "Data metadati: 2026-12-28. Coerente con la finestra temporale di osservatorio."
     },
     {
       "name": "State & Score Consistency",
