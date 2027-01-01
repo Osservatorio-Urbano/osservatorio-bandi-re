@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T13:18:47.785Z",
+  "timestamp": "2027-01-01T13:50:10.668Z",
   "dataset_version": "2.0.0-canonical",
   "total_records": 169,
   "schema_valid": true,
@@ -31,12 +31,12 @@
     {
       "name": "Dataset Freshness Policy",
       "passed": true,
-      "details": "Data metadati: 2026-12-31. Coerente con la finestra temporale di osservatorio."
+      "details": "Data metadati: 2027-01-01. Coerente con la finestra temporale di osservatorio."
     },
     {
       "name": "State & Score Consistency",
       "passed": false,
-      "details": "Trovati 23 bandi chiusi con score anomalo (>80)."
+      "details": "Trovati 27 bandi chiusi con score anomalo (>80)."
     }
   ]
 }
